@@ -1,0 +1,21 @@
+address,price,bedrooms,bathrooms,sqft,property_type,year_built,listing_date,agent,url,price_per_sqft
+"1 Main Street, New York",960492,5,4,2899,Apartment,2023,2025-08-01,Agent 1,https://example.com/property/1,331.32
+"2 Main Street, New York",363496,2,2,1654,Apartment,1979,2025-08-01,Agent 2,https://example.com/property/2,219.77
+"3 Main Street, New York",740326,2,1,1464,Condo,2019,2025-08-01,Agent 3,https://example.com/property/3,505.69
+"4 Main Street, New York",730958,2,1,1301,House,1960,2025-08-01,Agent 4,https://example.com/property/4,561.84
+"5 Main Street, New York",853758,5,3,1594,House,1993,2025-08-01,Agent 5,https://example.com/property/5,535.61
+"6 Main Street, New York",668202,3,2,2459,Townhouse,1977,2025-08-01,Agent 6,https://example.com/property/6,271.74
+"7 Main Street, New York",470046,2,2,1702,House,2021,2025-08-01,Agent 7,https://example.com/property/7,276.17
+"8 Main Street, New York",367746,4,4,1797,House,1977,2025-08-01,Agent 8,https://example.com/property/8,204.64
+"9 Main Street, New York",359876,3,2,1665,House,1994,2025-08-01,Agent 9,https://example.com/property/9,216.14
+"10 Main Street, New York",324037,2,4,2617,Townhouse,2010,2025-08-01,Agent 10,https://example.com/property/10,123.82
+"11 Main Street, New York",984702,4,3,1077,Townhouse,1962,2025-08-01,Agent 11,https://example.com/property/11,914.3
+"12 Main Street, New York",432346,3,4,2206,Condo,1993,2025-08-01,Agent 12,https://example.com/property/12,195.99
+"13 Main Street, New York",240682,3,2,2271,Condo,2021,2025-08-01,Agent 13,https://example.com/property/13,105.98
+"14 Main Street, New York",363087,2,1,1006,Condo,2022,2025-08-01,Agent 14,https://example.com/property/14,360.92
+"15 Main Street, New York",683395,5,4,1367,Townhouse,2000,2025-08-01,Agent 15,https://example.com/property/15,499.92
+"16 Main Street, New York",494892,1,4,1980,Townhouse,1970,2025-08-01,Agent 16,https://example.com/property/16,249.95
+"17 Main Street, New York",605525,5,1,1350,Condo,1978,2025-08-01,Agent 17,https://example.com/property/17,448.54
+"18 Main Street, New York",692971,1,1,2703,Condo,2013,2025-08-01,Agent 18,https://example.com/property/18,256.37
+"19 Main Street, New York",941961,5,2,2032,Townhouse,1989,2025-08-01,Agent 19,https://example.com/property/19,463.56
+"20 Main Street, New York",455733,5,3,1452,Condo,2000,2025-08-01,Agent 20,https://example.com/property/20,313.87

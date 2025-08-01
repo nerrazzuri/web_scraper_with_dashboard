@@ -1,0 +1,71 @@
+name,price,rating,reviews,availability,seller,date_scraped,url
+laptop Product 1,229.61,4.5,106,Out of Stock,Seller 1,2025-08-01 23:07:13,https://example.com/product/1
+laptop Product 2,629.75,4.8,425,In Stock,Seller 2,2025-08-01 23:07:13,https://example.com/product/2
+laptop Product 3,133.25,4.2,639,In Stock,Seller 3,2025-08-01 23:07:13,https://example.com/product/3
+laptop Product 4,582.52,4.8,50,Out of Stock,Seller 4,2025-08-01 23:07:13,https://example.com/product/4
+laptop Product 5,137.65,3.7,279,In Stock,Seller 5,2025-08-01 23:07:13,https://example.com/product/5
+laptop Product 6,461.38,4.7,103,Limited,Seller 6,2025-08-01 23:07:13,https://example.com/product/6
+laptop Product 7,611.13,4.5,889,Limited,Seller 7,2025-08-01 23:07:13,https://example.com/product/7
+laptop Product 8,371.45,4.4,282,In Stock,Seller 8,2025-08-01 23:07:13,https://example.com/product/8
+laptop Product 9,319.74,3.9,945,Out of Stock,Seller 9,2025-08-01 23:07:13,https://example.com/product/9
+laptop Product 10,458.55,3.5,286,In Stock,Seller 10,2025-08-01 23:07:13,https://example.com/product/10
+laptop Product 11,844.74,3.6,545,Out of Stock,Seller 11,2025-08-01 23:07:13,https://example.com/product/11
+laptop Product 12,434.94,4.5,68,Out of Stock,Seller 12,2025-08-01 23:07:13,https://example.com/product/12
+laptop Product 13,350.47,4.3,792,Limited,Seller 13,2025-08-01 23:07:13,https://example.com/product/13
+laptop Product 14,816.35,3.9,83,Limited,Seller 14,2025-08-01 23:07:13,https://example.com/product/14
+laptop Product 15,670.7,3.3,345,Limited,Seller 15,2025-08-01 23:07:13,https://example.com/product/15
+laptop Product 16,218.13,3.5,982,In Stock,Seller 16,2025-08-01 23:07:13,https://example.com/product/16
+laptop Product 17,813.53,4.6,921,Limited,Seller 17,2025-08-01 23:07:13,https://example.com/product/17
+laptop Product 18,898.46,4.6,832,Out of Stock,Seller 18,2025-08-01 23:07:13,https://example.com/product/18
+laptop Product 19,350.26,3.7,995,In Stock,Seller 19,2025-08-01 23:07:13,https://example.com/product/19
+laptop Product 20,494.56,3.7,49,Out of Stock,Seller 20,2025-08-01 23:07:13,https://example.com/product/20
+laptop Product 21,436.29,4.3,431,Limited,Seller 21,2025-08-01 23:07:13,https://example.com/product/21
+laptop Product 22,153.51,3.2,906,Limited,Seller 22,2025-08-01 23:07:13,https://example.com/product/22
+laptop Product 23,696.42,3.9,968,Limited,Seller 23,2025-08-01 23:07:13,https://example.com/product/23
+laptop Product 24,897.7,4.9,285,Out of Stock,Seller 24,2025-08-01 23:07:13,https://example.com/product/24
+laptop Product 25,948.86,3.9,379,Out of Stock,Seller 25,2025-08-01 23:07:13,https://example.com/product/25
+laptop Product 26,214.29,3.9,840,Out of Stock,Seller 26,2025-08-01 23:07:13,https://example.com/product/26
+laptop Product 27,328.12,4.9,930,Limited,Seller 27,2025-08-01 23:07:13,https://example.com/product/27
+laptop Product 28,180.51,3.4,623,In Stock,Seller 28,2025-08-01 23:07:13,https://example.com/product/28
+laptop Product 29,116.74,3.1,394,In Stock,Seller 29,2025-08-01 23:07:13,https://example.com/product/29
+laptop Product 30,430.72,3.5,258,Out of Stock,Seller 30,2025-08-01 23:07:13,https://example.com/product/30
+laptop Product 31,549.55,3.1,15,In Stock,Seller 31,2025-08-01 23:07:13,https://example.com/product/31
+laptop Product 32,344.27,4.3,107,Limited,Seller 32,2025-08-01 23:07:13,https://example.com/product/32
+laptop Product 33,71.25,4.0,403,Limited,Seller 33,2025-08-01 23:07:13,https://example.com/product/33
+laptop Product 34,101.97,4.0,720,In Stock,Seller 34,2025-08-01 23:07:13,https://example.com/product/34
+laptop Product 35,582.69,3.4,27,Out of Stock,Seller 35,2025-08-01 23:07:13,https://example.com/product/35
+laptop Product 36,375.22,3.5,167,Limited,Seller 36,2025-08-01 23:07:13,https://example.com/product/36
+laptop Product 37,173.84,4.3,28,Out of Stock,Seller 37,2025-08-01 23:07:13,https://example.com/product/37
+laptop Product 38,652.51,4.6,423,In Stock,Seller 38,2025-08-01 23:07:13,https://example.com/product/38
+laptop Product 39,578.1,4.5,218,Out of Stock,Seller 39,2025-08-01 23:07:13,https://example.com/product/39
+laptop Product 40,877.19,3.1,969,In Stock,Seller 40,2025-08-01 23:07:13,https://example.com/product/40
+laptop Product 41,681.99,4.6,495,Out of Stock,Seller 41,2025-08-01 23:07:13,https://example.com/product/41
+laptop Product 42,609.9,4.6,677,In Stock,Seller 42,2025-08-01 23:07:13,https://example.com/product/42
+laptop Product 43,278.12,3.2,472,Limited,Seller 43,2025-08-01 23:07:13,https://example.com/product/43
+laptop Product 44,409.7,4.4,307,Limited,Seller 44,2025-08-01 23:07:13,https://example.com/product/44
+laptop Product 45,482.59,3.8,566,In Stock,Seller 45,2025-08-01 23:07:13,https://example.com/product/45
+laptop Product 46,34.5,4.1,51,Limited,Seller 46,2025-08-01 23:07:13,https://example.com/product/46
+laptop Product 47,283.98,3.5,89,Out of Stock,Seller 47,2025-08-01 23:07:13,https://example.com/product/47
+laptop Product 48,313.04,4.1,163,Out of Stock,Seller 48,2025-08-01 23:07:13,https://example.com/product/48
+laptop Product 49,153.86,4.0,430,Limited,Seller 49,2025-08-01 23:07:13,https://example.com/product/49
+laptop Product 50,320.23,3.0,536,Limited,Seller 50,2025-08-01 23:07:13,https://example.com/product/50
+laptop Product 51,939.06,4.3,324,Limited,Seller 51,2025-08-01 23:07:13,https://example.com/product/51
+laptop Product 52,601.68,3.4,186,In Stock,Seller 52,2025-08-01 23:07:13,https://example.com/product/52
+laptop Product 53,151.33,3.2,435,In Stock,Seller 53,2025-08-01 23:07:13,https://example.com/product/53
+laptop Product 54,246.63,3.5,313,In Stock,Seller 54,2025-08-01 23:07:13,https://example.com/product/54
+laptop Product 55,951.94,3.2,492,Limited,Seller 55,2025-08-01 23:07:13,https://example.com/product/55
+laptop Product 56,784.78,4.4,826,Limited,Seller 56,2025-08-01 23:07:13,https://example.com/product/56
+laptop Product 57,781.82,4.7,829,In Stock,Seller 57,2025-08-01 23:07:13,https://example.com/product/57
+laptop Product 58,73.15,4.0,722,Limited,Seller 58,2025-08-01 23:07:13,https://example.com/product/58
+laptop Product 59,79.83,5.0,630,In Stock,Seller 59,2025-08-01 23:07:13,https://example.com/product/59
+laptop Product 60,195.11,4.5,273,Limited,Seller 60,2025-08-01 23:07:13,https://example.com/product/60
+laptop Product 61,498.63,4.8,222,In Stock,Seller 61,2025-08-01 23:07:13,https://example.com/product/61
+laptop Product 62,407.52,3.8,428,Limited,Seller 62,2025-08-01 23:07:13,https://example.com/product/62
+laptop Product 63,85.01,3.3,576,In Stock,Seller 63,2025-08-01 23:07:13,https://example.com/product/63
+laptop Product 64,371.47,3.7,802,Out of Stock,Seller 64,2025-08-01 23:07:13,https://example.com/product/64
+laptop Product 65,856.49,4.2,873,Out of Stock,Seller 65,2025-08-01 23:07:13,https://example.com/product/65
+laptop Product 66,221.09,4.7,89,In Stock,Seller 66,2025-08-01 23:07:13,https://example.com/product/66
+laptop Product 67,851.19,3.6,761,In Stock,Seller 67,2025-08-01 23:07:13,https://example.com/product/67
+laptop Product 68,985.57,4.6,133,Limited,Seller 68,2025-08-01 23:07:13,https://example.com/product/68
+laptop Product 69,299.33,4.2,628,Limited,Seller 69,2025-08-01 23:07:13,https://example.com/product/69
+laptop Product 70,634.68,4.7,603,In Stock,Seller 70,2025-08-01 23:07:13,https://example.com/product/70
